@@ -6,4 +6,9 @@
 * #### Add New Student
 * #### Delete Existing Student
 * #### Update a Student
+
+
+## Login
+#### User needs to provide the User Id and the correct password in order to login to the system. If the username or the password in not correct the permission to use the application will be denied
 ![](https://github.com/NoumanZafar/Mean_Application/blob/master/src/assets/ApplicationScreenShots/Login.PNG)
+#### If user enters the wrong details the this message is displayed using Angular Material.
